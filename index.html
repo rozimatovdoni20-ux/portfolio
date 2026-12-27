@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doniyorbek Ro‘zimatov — Full-Stack Developer & Digital Architect</title>
+  <meta name="description" content="Doniyorbek Ro‘zimatov — Full-Stack Web & AI Systems Developer. Multilingual Portfolio (UZ / RU / EN)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Custom Magnetic Cursor & Top Scroll Progress -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Ambient Color Orbs -->
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+  <div class="ambient-orb orb-3" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo">
+        <span class="brand-badge">DR</span>
+        <span>DONIYORBEK<span class="accent-text">.DEV</span></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#about" data-i18n="nav_about">01. HAQIMDA</a>
+        <a href="#services" data-i18n="nav_services">02. YO‘NALISHLAR</a>
+        <a href="#projects" data-i18n="nav_projects">03. LOYIHALAR</a>
+        <a href="#credentials" data-i18n="nav_credentials">04. NATIJALAR</a>
+        <a href="#contact" data-i18n="nav_contact">05. ALOQA</a>
+      </nav>
+
+      <div class="header-controls">
+        <!-- Language Switcher (UZ / RU / EN) -->
+        <div class="lang-switcher" role="group" aria-label="Tilni tanlash">
+          <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <button class="theme-btn" id="theme-btn" aria-label="Mavzuni almashtirish">
+          <span class="theme-dot"></span>
+          <span id="theme-label">DARK MODE</span>
+        </button>
+        <button type="button" class="admin-trigger-btn" id="admin-open-btn" title="Admin Panel" aria-label="Admin Panel">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </button>
+        <button class="burger-btn" id="burger-btn" aria-label="Menyu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Editorial Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-top-meta hero-anim" style="--delay: 0.05s;">
+          <span class="meta-pill pill-live"><i class="pulse-dot"></i><span data-i18n="hero_pill_1">AVAILABLE FOR PROJECTS — 2026</span></span>
+          <span class="meta-pill pill-indigo" data-i18n="hero_pill_2">FULL-STACK WEB &amp; AI ENGINEER</span>
+          <span class="meta-pill pill-emerald" data-i18n="hero_pill_3">UZBEKISTAN</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-left">
+            <h1 class="hero-display hero-anim" style="--delay: 0.15s;">
+              DONIYORBEK<br />
+              <span class="gradient-stroke">RO‘ZIMATOV</span>
+            </h1>
+            <p class="hero-lead hero-anim" style="--delay: 0.25s;" data-i18n-html="hero_lead">
+              Murakkab web-tizimlar, EdTech SaaS platformalar, elektron tijorat yechimlari va sun’iy intellektga asoslangan Telegram botlarni noldan ishlab chiquvchi <strong>Full-Stack Developer</strong>.
+            </p>
+
+            <div class="hero-actions hero-anim" style="--delay: 0.35s;">
+              <a href="#projects" class="btn-solid magnetic-btn">
+                <span data-i18n="hero_btn_projects">TANLANGAN LOYIHALAR</span>
+                <span class="btn-arrow">&darr;</span>
+              </a>
+              <a href="#contact" class="btn-outline magnetic-btn" data-i18n="hero_btn_contact">BOG‘LANISH</a>
+            </div>
+
+            <div class="hero-stats-strip hero-anim" style="--delay: 0.45s;">
+              <div class="stat-cell" data-accent="blue">
+                <span class="stat-num" data-count="40" data-suffix="+" data-projects-stat="true">0+</span>
+                <span class="stat-txt" data-i18n="stat_1">ISHGA TUSHIRILGAN LOYIHALAR</span>
+              </div>
+              <div class="stat-cell" data-accent="indigo">
+                <span class="stat-num" data-count="1440">0</span>
+                <span class="stat-txt" data-i18n="stat_2">SAT SCORE (790 MATH)</span>
+              </div>
+              <div class="stat-cell" data-accent="emerald">
+                <span class="stat-num">7.0</span>
+                <span class="stat-txt" data-i18n="stat_3">IELTS ACADEMIC BAND</span>
+              </div>
+              <div class="stat-cell" data-accent="amber">
+                <span class="stat-num">5.0</span>
+                <span class="stat-txt" data-i18n="stat_4">GPA • SCHOOL NO. 55</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right hero-anim" style="--delay: 0.3s;">
+            <div class="portrait-card tilt-card" id="portrait-card">
+              <div class="portrait-glow"></div>
+              <div class="portrait-inner">
+                <img
+                  src="assets/me.jpg"
+                  alt="Doniyorbek Ro‘zimatov"
+                  id="portrait-img"
+                  class="portrait-img"
+                />
+                <div class="portrait-overlay-tag">
+                  <span class="tag-dot"></span>
+                  <span>Full-Stack Architect</span>
+                </div>
+              </div>
+              <div class="portrait-caption">
+                <div>
+                  <strong>DONIYORBEK RO‘ZIMATOV</strong>
+                  <small>JS • TS • React • Node • Python</small>
+                </div>
+                <label for="photo-picker" class="photo-change-btn" data-i18n="photo_btn" title="Rasmni tanlash">RASM &uarr;</label>
+                <input type="file" id="photo-picker" accept="image/*" hidden />
+              </div>
+              <button type="button" class="intro-play" id="intro-open" aria-haspopup="dialog" aria-controls="intro-dialog">
+                <span class="intro-thumb"><img src="assets/intro-thumb.jpg" alt="" width="64" height="64" /></span>
+                <span class="intro-text">
+                  <strong data-i18n="intro_btn">Videoni boshlash</strong>
+                  <small data-i18n="intro_sub">Men haqimda, 45 soniya</small>
+                </span>
+                <span class="intro-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kinetic Marquee Strip -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>FULL-STACK ENGINEERING</span>
+          <span class="m-sep">&bull;</span>
+          <span>EDTECH &amp; SAAS SYSTEMS</span>
+          <span class="m-sep">&bull;</span>
+          <span>GEMINI AI INTEGRATIONS</span>
+          <span class="m-sep">&bull;</span>
+          <span>E-COMMERCE &amp; MEDTECH</span>
+          <span class="m-sep">&bull;</span>
+          <span>TELEGRAM BOT ECOSYSTEMS</span>
+          <span class="m-sep">&bull;</span>
+          <span>FULL-STACK ENGINEERING</span>
+          <span class="m-sep">&bull;</span>
+          <span>EDTECH &amp; SAAS SYSTEMS</span>
+          <span class="m-sep">&bull;</span>
+          <span>GEMINI AI INTEGRATIONS</span>
+          <span class="m-sep">&bull;</span>
+          <span>E-COMMERCE &amp; MEDTECH</span>
+          <span class="m-sep">&bull;</span>
+          <span>TELEGRAM BOT ECOSYSTEMS</span>
+          <span class="m-sep">&bull;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. About Section -->
+    <section class="editorial-section" id="about">
+      <div class="container">
+        <div class="section-label-bar reveal-up">
+          <span class="sec-code"><span class="code-accent">01</span> / <span data-i18n="sec_01_code">DEVELOPER PROFILE</span></span>
+          <span class="sec-name" data-i18n="sec_01_name">ENGINEERING PHILOSOPHY</span>
+        </div>
+
+        <div class="about-split">
+          <div class="about-headline reveal-up">
+            <h2 data-i18n-html="about_title">Muhandislik aniqligi, <span class="highlight-word">toza arxitektura</span> va biznes natijasi.</h2>
+          </div>
+          <div class="about-body reveal-up">
+            <p data-i18n-html="about_p1">
+              Men <strong>Doniyorbek Ro‘zimatov</strong> — g‘oyadan to‘liq ishlaydigan raqamli mahsulotgacha bo‘lgan barcha bosqichlarni mustaqil amalga oshiruvchi Full-Stack dasturchiman. 55-sonli ixtisoslashtirilgan maktab o‘quvchisi sifatida kuchli matematik baza (<strong>SAT Math 790</strong>) va ingliz tilini mukammal bilish (<strong>IELTS 7.0</strong>) menga global texnologik standartlar asosida ishlash imkonini beradi.
+            </p>
+            <p data-i18n-html="about_p2">
+              Frontendda zamonaviy va interaktiv interfeyslar, backendda esa xavfsiz ma’lumotlar bazasi, admin boshqaruv panellari hamda Telegram Bot API integratsiyalarini <strong>Railway</strong>, <strong>Netlify</strong> va <strong>Supabase</strong> bulutli infratuzilmalarida ishga tushiraman.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Numbered Editorial Rows -->
+    <section class="editorial-section" id="services">
+      <div class="container">
+        <div class="section-label-bar reveal-up">
+          <span class="sec-code"><span class="code-accent">02</span> / <span data-i18n="sec_02_code">CORE CAPABILITIES</span></span>
+          <span class="sec-name" data-i18n="sec_02_name">WHAT I BUILD</span>
+        </div>
+
+        <div class="numbered-list" id="capabilities-list">
+          <article class="num-row reveal-row" style="--row-color: #2563eb;">
+            <div class="num-col">
+              <span class="big-num">01</span>
+            </div>
+            <div class="content-col">
+              <div class="row-head-line">
+                <h3 class="row-title" data-i18n="cap_1_title">FULL-STACK WEB ARCHITECTURE</h3>
+                <span class="row-tag">WEB SYSTEMS</span>
+              </div>
+              <p class="row-desc" data-i18n="cap_1_desc">
+                Yuqori yuklamaga chidamli, tezkor va barcha qurilmalarga moslashuvchan web-ilovalar. HTML5, CSS3, JavaScript, TypeScript, React, Node.js va Supabase asosida to‘liq tizimlar ishlab chiqish.
+              </p>
+            </div>
+          </article>
+
+          <article class="num-row reveal-row" style="--row-color: #4f46e5;">
+            <div class="num-col">
+              <span class="big-num">02</span>
+            </div>
+            <div class="content-col">
+              <div class="row-head-line">
+                <h3 class="row-title" data-i18n="cap_2_title">SAAS &amp; EDTECH PLATFORMS</h3>
+                <span class="row-tag">EDTECH &amp; MOCK</span>
+              </div>
+              <p class="row-desc" data-i18n="cap_2_desc">
+                O‘quv markazlari va imtihon tizimlari uchun ko‘p rolli boshqaruv panellari, Desmos kalkulyator integratsiyasi, interaktiv fan modullari hamda real vaqtdagi tahliliy jadvallar.
+              </p>
+            </div>
+          </article>
+
+          <article class="num-row reveal-row" style="--row-color: #0d9488;">
+            <div class="num-col">
+              <span class="big-num">03</span>
+            </div>
+            <div class="content-col">
+              <div class="row-head-line">
+                <h3 class="row-title" data-i18n="cap_3_title">E-COMMERCE &amp; MED SYSTEMS</h3>
+                <span class="row-tag">COMMERCE &amp; HEALTH</span>
+              </div>
+              <p class="row-desc" data-i18n="cap_3_desc">
+                Restoranlar, onlayn dorixonalar va klinikalar uchun buyurtma savatchasi, xarita orqali yetkazib berish manzilini tanlash, parollangan admin panel va tezkor operator bildirishnomalari.
+              </p>
+            </div>
+          </article>
+
+          <article class="num-row reveal-row" style="--row-color: #7c3aed;">
+            <div class="num-col">
+              <span class="big-num">04</span>
+            </div>
+            <div class="content-col">
+              <div class="row-head-line">
+                <h3 class="row-title" data-i18n="cap_4_title">AI INTEGRATION &amp; TELEGRAM BOTS</h3>
+                <span class="row-tag">AI &amp; AUTOMATION</span>
+              </div>
+              <p class="row-desc" data-i18n="cap_4_desc">
+                Gemini AI yordamchilar, avtomatlashtirilgan PDF-test generatorlari hamda Python (aiogram / telebot) yordamida biznes jarayonlarini boshqaruvchi yuqori tezlikdagi Telegram botlar.
+              </p>
+            </div>
+          </article>
+
+          <article class="num-row reveal-row" style="--row-color: #0284c7;">
+            <div class="num-col">
+              <span class="big-num">05</span>
+            </div>
+            <div class="content-col">
+              <div class="row-head-line">
+                <h3 class="row-title" data-i18n="cap_5_title">UI/UX &amp; INTERACTIVE SHOWCASES</h3>
+                <span class="row-tag">MOTION &amp; 3D</span>
+              </div>
+              <p class="row-desc" data-i18n="cap_5_desc">
+                Breanding va mahsulot taqdimotlari uchun zamonaviy dizaynlar, 3D vizual elementlar (Three.js), silliq skroll animatsiyalari va mukammal tipografika.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Selected Projects -->
+    <section class="editorial-section" id="projects">
+      <div class="container">
+        <div class="section-label-bar reveal-up">
+          <span class="sec-code"><span class="code-accent">03</span> / <span data-i18n="sec_03_code">DEPLOYED PROJECTS</span></span>
+          <span class="sec-name" data-i18n="sec_03_name">SELECTED WORKS (40)</span>
+        </div>
+
+        <div class="filter-strip reveal-up" id="filter-strip">
+          <button class="f-tab active" data-filter="all" data-i18n="filter_all">BARCHASI (40)</button>
+          <button class="f-tab" data-filter="saas" data-i18n="filter_saas">SAAS &amp; EDTECH</button>
+          <button class="f-tab" data-filter="ecommerce" data-i18n="filter_ecom">E-COMMERCE &amp; MED</button>
+          <button class="f-tab" data-filter="showcase" data-i18n="filter_ui">SHOWCASE &amp; UI</button>
+          <button class="f-tab" data-filter="bot" data-i18n="filter_bot">TELEGRAM BOT</button>
+        </div>
+
+        <div class="numbered-list projects-editorial" id="projects-container"></div>
+      </div>
+    </section>
+
+    <!-- 04. Credentials & Tech Stack -->
+    <section class="editorial-section" id="credentials">
+      <div class="container">
+        <div class="section-label-bar reveal-up">
+          <span class="sec-code"><span class="code-accent">04</span> / <span data-i18n="sec_04_code">STACK &amp; CREDENTIALS</span></span>
+          <span class="sec-name" data-i18n="sec_04_name">TECHNOLOGIES &amp; HONORS</span>
+        </div>
+
+        <div class="cred-grid">
+          <div class="cred-block reveal-up" style="--card-accent: #2563eb;">
+            <span class="cred-tag">FRONTEND &amp; UI</span>
+            <h4>HTML5 • CSS3 • Tailwind CSS • JavaScript (ES6+) • TypeScript • React • Three.js</h4>
+          </div>
+          <div class="cred-block reveal-up" style="--card-accent: #0d9488;">
+            <span class="cred-tag">BACKEND &amp; CLOUD</span>
+            <h4>Node.js • Express • Python • Supabase • PostgreSQL • REST API • Railway • Netlify</h4>
+          </div>
+          <div class="cred-block reveal-up" style="--card-accent: #4f46e5;">
+            <span class="cred-tag" data-i18n="cred_3_tag">ACADEMIC RECORD</span>
+            <h4 data-i18n="cred_3_text">SAT 1440 (Math 790) • IELTS 7.0 • 5.0 GPA (55-sonli ixtisoslashtirilgan maktab) • Ingliz tili olimpiadasi 1-o‘rin</h4>
+          </div>
+          <div class="cred-block reveal-up" style="--card-accent: #d97706;">
+            <span class="cred-tag" data-i18n="cred_4_tag">COMMUNITY &amp; LEADERSHIP</span>
+            <h4 data-i18n="cred_4_text">Tenfinity Volunteer Team • Ibrat Debate Club • End-to-End Product Engineering</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. Contact Section -->
+    <section class="editorial-section contact-section" id="contact">
+      <div class="container">
+        <div class="section-label-bar reveal-up">
+          <span class="sec-code"><span class="code-accent">05</span> / <span data-i18n="sec_05_code">INITIATE A PROJECT</span></span>
+          <span class="sec-name" data-i18n="sec_05_name">GET IN TOUCH</span>
+        </div>
+
+        <div class="contact-split">
+          <div class="contact-left reveal-up">
+            <h2 data-i18n-html="contact_title">Yangi loyiha yoki hamkorlik uchun <span class="highlight-word">bog‘laning</span>.</h2>
+            <p data-i18n="contact_sub">
+              Web-platforma, biznes avtomatizatsiyasi yoki Telegram bot yaratish bo‘yicha takliflaringizni yuboring.
+            </p>
+
+            <div class="direct-links">
+              <a href="https://github.com/t77-lab" target="_blank" rel="noopener noreferrer" class="dir-link">
+                <span>GITHUB</span>
+                <strong>github.com/t77-lab &nearr;</strong>
+              </a>
+              <a href="https://t.me/eduai_bbot" target="_blank" rel="noopener noreferrer" class="dir-link">
+                <span>TELEGRAM BOT</span>
+                <strong>@eduai_bbot &nearr;</strong>
+              </a>
+              <a href="mailto:rd04300430@gmail.com" class="dir-link">
+                <span>EMAIL</span>
+                <strong>rd04300430@gmail.com &nearr;</strong>
+              </a>
+            </div>
+          </div>
+
+          <form class="editorial-form reveal-up" id="editorial-form">
+            <div class="field-row">
+              <label for="c-name" data-i18n="form_name_lbl">ISMINGIZ</label>
+              <input type="text" id="c-name" data-i18n-placeholder="form_name_ph" placeholder="Ism va familiyangiz" required />
+            </div>
+            <div class="field-row">
+              <label for="c-handle" data-i18n="form_contact_lbl">TELEGRAM YOKI EMAIL</label>
+              <input type="text" id="c-handle" data-i18n-placeholder="form_contact_ph" placeholder="@username yoki email@domain.com" required />
+            </div>
+            <div class="field-row">
+              <label for="c-msg" data-i18n="form_msg_lbl">LOYIHA TAVSIFI</label>
+              <textarea id="c-msg" rows="4" data-i18n-placeholder="form_msg_ph" placeholder="Qanday tizim yoki veb-sayt kerak?" required></textarea>
+            </div>
+            <button type="submit" class="btn-solid btn-block magnetic-btn" data-i18n="form_submit">XABARNI YUBORISH &rarr;</button>
+            <p class="form-status" id="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Live Preview Modal -->
+  <div class="preview-modal" id="preview-modal" aria-hidden="true">
+    <div class="preview-box">
+      <div class="preview-top">
+        <div class="preview-title-wrap">
+          <span class="preview-num" id="m-num">01</span>
+          <strong class="preview-name" id="m-title">Project Name</strong>
+        </div>
+        <div class="preview-btns">
+          <a href="#" target="_blank" rel="noopener noreferrer" id="m-ext" class="btn-solid btn-xs" data-i18n="modal_open">SAYTNI OCHISH &nearr;</a>
+          <button type="button" id="m-close" class="btn-outline btn-xs" data-i18n="modal_close">YOPISH &times;</button>
+        </div>
+      </div>
+      <div class="preview-frame-wrap">
+        <iframe id="m-iframe" title="Live Site Preview" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Panel Modal -->
+  <div class="admin-modal" id="admin-modal" aria-hidden="true">
+    <div class="admin-box">
+      <div class="admin-top">
+        <div class="admin-title-wrap">
+          <span class="admin-badge">ADMIN</span>
+          <strong>PORTFOLIO LOYIHALAR BOSHQARUVI</strong>
+        </div>
+        <button type="button" id="admin-close-btn" class="btn-outline btn-xs">YOPISH &times;</button>
+      </div>
+
+      <!-- Auth Gate -->
+      <div class="admin-auth-view" id="admin-auth-view">
+        <div class="admin-auth-card">
+          <span class="admin-auth-kicker">XAVFSIZ KIRISH</span>
+          <h3>Admin Panelga Kirish</h3>
+          <p>Yangi loyihalar qo‘shish, mavjudlarini tahrirlash va ro‘yxatni boshqarish uchun parolni kiriting.</p>
+          <form id="admin-auth-form" class="admin-auth-form">
+            <label for="admin-password">ADMIN PAROLI</label>
+            <div class="admin-pass-row">
+              <input type="password" id="admin-password" placeholder="Parolni kiriting" autocomplete="current-password" required />
+              <button type="button" id="admin-toggle-pass" class="btn-outline btn-xs">KO‘RSATISH</button>
+            </div>
+            <p class="admin-auth-error" id="admin-auth-error"></p>
+            <button type="submit" class="btn-solid btn-block">KIRISH &rarr;</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Dashboard -->
+      <div class="admin-dashboard-view" id="admin-dashboard-view" hidden>
+        <div class="admin-toolbar">
+          <div class="admin-toolbar-info">
+            <span class="adm-pill" id="admin-count-badge">40 TA LOYIHA</span>
+            <span class="adm-pill adm-sync-pill" id="admin-sync-badge">STANDART RO‘YXAT</span>
+          </div>
+          <div class="admin-toolbar-actions">
+            <button type="button" id="admin-export-btn" class="btn-solid btn-xs">projects.js YUKLASH &darr;</button>
+            <button type="button" id="admin-copy-btn" class="btn-outline btn-xs">KODNI NUSXALASH</button>
+            <button type="button" id="admin-reset-btn" class="btn-outline btn-xs">ASLINI TIKLASH</button>
+            <button type="button" id="admin-logout-btn" class="btn-outline btn-xs">CHIQISH</button>
+          </div>
+        </div>
+
+        <div class="admin-toast" id="admin-toast" role="status" aria-live="polite"></div>
+
+        <div class="admin-grid">
+          <!-- Left: Add / Edit Form -->
+          <form class="admin-form-card" id="admin-project-form">
+            <div class="adm-card-head">
+              <h4 id="admin-form-title">YANGI LOYIHA QO‘SHISH</h4>
+              <button type="button" id="adm-cancel-edit" class="btn-outline btn-xs" hidden>BEKOR QILISH</button>
+            </div>
+
+            <input type="hidden" id="adm-edit-id" value="" />
+
+            <div class="adm-field">
+              <label for="adm-title">LOYIHA NOMI *</label>
+              <input type="text" id="adm-title" placeholder="Masalan: GENTRO MEN — ERKAKLAR KIYIMI DO‘KONI" required />
+            </div>
+
+            <div class="adm-row-2">
+              <div class="adm-field">
+                <label for="adm-category">KATEGORIYA *</label>
+                <select id="adm-category" required>
+                  <option value="ecommerce">E-COMMERCE &amp; MED</option>
+                  <option value="saas">SAAS &amp; EDTECH</option>
+                  <option value="showcase">SHOWCASE &amp; UI</option>
+                  <option value="bot">TELEGRAM BOT</option>
+                </select>
+              </div>
+              <div class="adm-field">
+                <label for="adm-color">AKSENT RANGI</label>
+                <div class="adm-color-wrap">
+                  <input type="color" id="adm-color" value="#2563eb" />
+                  <div class="adm-swatches">
+                    <button type="button" class="adm-swatch" data-color="#2563eb" style="background:#2563eb" aria-label="Blue"></button>
+                    <button type="button" class="adm-swatch" data-color="#0d9488" style="background:#0d9488" aria-label="Teal"></button>
+                    <button type="button" class="adm-swatch" data-color="#4f46e5" style="background:#4f46e5" aria-label="Indigo"></button>
+                    <button type="button" class="adm-swatch" data-color="#be185d" style="background:#be185d" aria-label="Pink"></button>
+                    <button type="button" class="adm-swatch" data-color="#d97706" style="background:#d97706" aria-label="Amber"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="adm-row-2">
+              <div class="adm-field">
+                <label for="adm-url">ASOSIY HAVOLA (URL) *</label>
+                <input type="url" id="adm-url" placeholder="https://example.netlify.app" required />
+              </div>
+              <div class="adm-field">
+                <label for="adm-domain">DOMEN / YORLIQ</label>
+                <input type="text" id="adm-domain" placeholder="example.netlify.app (avtomatik)" />
+              </div>
+            </div>
+
+            <div class="adm-field">
+              <div class="adm-field-head">
+                <label>QO‘SHIMCHA HAVOLALAR (BOT YOKI TELEGRAM GURUH)</label>
+                <button type="button" id="adm-add-link-btn" class="adm-mini-add">+ HAVOLA QO‘SHISH</button>
+              </div>
+              <div class="adm-extra-links" id="adm-extra-links"></div>
+            </div>
+
+            <div class="adm-field">
+              <label for="adm-desc-uz">TAVSIF (O‘ZBEKCHA) *</label>
+              <textarea id="adm-desc-uz" rows="3" placeholder="Loyiha vazifasi, imkoniyatlari va integratsiyalari haqida..." required></textarea>
+            </div>
+
+            <details class="adm-i18n-details">
+              <summary>Ruscha va Inglizcha tavsiflar (ixtiyoriy)</summary>
+              <div class="adm-i18n-fields">
+                <div class="adm-field">
+                  <label for="adm-desc-ru">TAVSIF (RUSCHA)</label>
+                  <textarea id="adm-desc-ru" rows="2" placeholder="Bo‘sh qoldirilsa O‘zbekcha matn ishlatiladi"></textarea>
+                </div>
+                <div class="adm-field">
+                  <label for="adm-desc-en">TAVSIF (INGLIZCHA)</label>
+                  <textarea id="adm-desc-en" rows="2" placeholder="If left empty, Uzbek description will be used"></textarea>
+                </div>
+              </div>
+            </details>
+
+            <div class="adm-field">
+              <label for="adm-tech">TEXNOLOGIYALAR (VERGUL BILAN)</label>
+              <input type="text" id="adm-tech" placeholder="HTML5, CSS3, JavaScript, Telegram Bot, Netlify" />
+            </div>
+
+            <label class="adm-checkbox-row">
+              <input type="checkbox" id="adm-previewable" checked />
+              <span>Saytni modal ichida jonli ko‘rsatish (Live Preview)</span>
+            </label>
+
+            <button type="submit" id="adm-submit-btn" class="btn-solid btn-block">LOYIHANI QO‘SHISH +</button>
+          </form>
+
+          <!-- Right: Projects List -->
+          <div class="admin-list-card">
+            <div class="adm-card-head">
+              <h4>MAVJUD LOYIHALAR</h4>
+              <input type="search" id="admin-search" class="adm-search" placeholder="Qidirish..." />
+            </div>
+            <div class="admin-projects-list" id="admin-projects-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <dialog class="intro-dialog" id="intro-dialog" aria-label="Doniyorbek Ro‘zimatov">
+    <button type="button" class="intro-close" id="intro-close" data-i18n="intro_close">Yopish</button>
+    <video id="intro-video" controls playsinline preload="none" poster="assets/intro-poster.jpg" width="1080" height="1920">
+      <source src="assets/intro.mp4" type="video/mp4" />
+    </video>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="yr">2026</span> DONIYORBEK RO‘ZIMATOV</span>
+      <div class="footer-right">
+        <span>HTML5 • CSS3 • VANILLA JAVASCRIPT</span>
+        <button type="button" class="footer-admin-btn" id="footer-admin-btn">ADMIN PANEL</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/intro.js"></script>
+</body>
+</html>
